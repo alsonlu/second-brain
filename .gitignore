@@ -1,0 +1,24 @@
+# The PARA workspace and its content never belong in this repo.
+# Guard against an accidental commit if someone runs a skill from here.
+/CLAUDE.md
+/inbox/
+/projects/
+/areas/
+/resources/
+/archives/
+
+# Local agent state
+.claude/settings.local.json
+.lavish/
+
+# OS / editor noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Python / Node helper noise
+__pycache__/
+*.pyc
+.venv/
+node_modules/
